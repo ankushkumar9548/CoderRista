@@ -1,0 +1,1390 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CodeRishta - Building Connections Through Code</title>
+    <!-- Meta tags for SEO -->
+    <meta name="description" content="Master Data Structures & Algorithms, Web Development, Programming Languages (C++, Java, Python), and Core CS Fundamentals. CodeRishta is the ultimate learning platform for college students and job seekers.">
+    <meta name="keywords" content="DSA, Web Development, OS, DBMS, Computer Networks, OOPs, Interview Prep, Placement Prep, Python, C++, Java, CodeRishta, Ankush Kumar">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;500;700&family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Header Navigation -->
+    <header class="header">
+        <div class="header-container">
+            <a href="#" class="logo">
+                <svg class="logo-svg" viewBox="0 0 100 40" xmlns="http://www.w3.org/2000/svg">
+                    <defs>
+                        <linearGradient id="coralGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                            <stop offset="0%" stop-color="#FF6B4A" />
+                            <stop offset="100%" stop-color="#FF8E75" />
+                        </linearGradient>
+                        <linearGradient id="goldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                            <stop offset="0%" stop-color="#E8B339" />
+                            <stop offset="100%" stop-color="#F2C85C" />
+                        </linearGradient>
+                        <filter id="glow">
+                            <feGaussianBlur stdDeviation="1.5" result="coloredBlur"/>
+                            <feMerge>
+                                <feMergeNode in="coloredBlur"/>
+                                <feMergeNode in="SourceGraphic"/>
+                            </feMerge>
+                        </filter>
+                    </defs>
+                    <!-- Left Bracket < -->
+                    <path d="M22 10 L8 20 L22 30" fill="none" stroke="url(#coralGrad)" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round" filter="url(#glow)"/>
+                    <!-- Right Bracket > -->
+                    <path d="M42 10 L56 20 L42 30" fill="none" stroke="url(#goldGrad)" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round" filter="url(#glow)"/>
+                    <!-- Connected Hands Symbol -->
+                    <path d="M22 23 C26 21, 28 21, 31 23 C33 24.5, 34 24.5, 36 23 C38 21.5, 40 21.5, 42 23" fill="none" stroke="#F5F0E8" stroke-width="2.5" stroke-linecap="round"/>
+                    <path d="M28 20 C30 18, 32 18, 34 20" fill="none" stroke="#FF6B4A" stroke-width="2" stroke-linecap="round"/>
+                    <path d="M30 26 C32 28, 34 28, 36 26" fill="none" stroke="#E8B339" stroke-width="2" stroke-linecap="round"/>
+                </svg>
+                <span class="logo-text">Code<span class="highlight-text">Rishta</span></span>
+            </a>
+            <nav class="nav-menu" id="navMenu">
+                <a href="#courses" class="nav-link">Courses</a>
+                <a href="#roadmap" class="nav-link">Roadmaps</a>
+                <a href="#visualizer" class="nav-link">DSA Visualizer</a>
+                <a href="#resources" class="nav-link">Free Resources</a>
+                <a href="#about" class="nav-link">About Mentor</a>
+                <a href="#contact" class="nav-link nav-btn-outline">Contact Us</a>
+            </nav>
+            <button id="themeToggle" class="theme-toggle-btn" aria-label="Toggle Theme">
+                <svg id="themeToggleIcon" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+                </svg>
+            </button>
+            <button class="mobile-toggle" aria-label="Toggle Menu" id="mobileToggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- Main Container -->
+    <main>
+        <!-- Hero Section -->
+        <section class="hero-section">
+            <div class="grid-container hero-grid">
+                <div class="hero-content">
+                    <div class="badge">🔥 Master Placements & Development</div>
+                    <div class="batch-tracker-hero">
+                        <span class="tracker-live">🔴 Batch Status:</span>
+                        <span class="tracker-seats">DSA & CS Core batch — <strong>44/50 Seats Filled</strong> (Filling Fast!)</span>
+                        <div class="tracker-progress-bg">
+                            <div class="tracker-progress-bar" style="width: 88%"></div>
+                        </div>
+                    </div>
+                    <h1 class="hero-title">
+                        Building Connections <br>
+                        <span class="gradient-text">Through Code</span>
+                    </h1>
+                    <p class="hero-subtitle">
+                        Learn <span id="typing-text" class="typing-highlight"></span><span class="cursor">|</span> from scratch. Tailored for college students to crack exams and secure placements in top tech companies.
+                    </p>
+                    <div class="hero-actions">
+                        <a href="#courses" class="btn btn-primary btn-glow">Explore Courses</a>
+                        <a href="#resources" class="btn btn-secondary">Get Cheatsheets</a>
+                    </div>
+                    <div class="hero-features">
+                        <div class="feat-item">
+                            <span class="feat-icon">💡</span>
+                            <span>Interactive Visualizers</span>
+                        </div>
+                        <div class="feat-item">
+                            <span class="feat-icon">👥</span>
+                            <span>Community Coding Support</span>
+                        </div>
+                        <div class="feat-item">
+                            <span class="feat-icon">🚀</span>
+                            <span>Placement Targeted Curriculum</span>
+                        </div>
+                    </div>
+                </div>
+                <!-- Interactive Hero Graphic: Mock Code Editor -->
+                <div class="hero-graphic">
+                    <div class="code-window">
+                        <div class="window-header">
+                            <span class="dot dot-red"></span>
+                            <span class="dot dot-yellow"></span>
+                            <span class="dot dot-green"></span>
+                            <span class="window-title">coderishta_dsa.cpp</span>
+                        </div>
+                        <div class="window-body">
+                            <pre><code><span class="code-keyword">#include</span> <span class="code-string">&lt;iostream&gt;</span>
+<span class="code-keyword">using namespace</span> std;
+
+<span class="code-comment">// Connect coding concepts to your dreams</span>
+<span class="code-keyword">struct</span> <span class="code-type">Student</span> {
+    string name;
+    string target = <span class="code-string">"Dream placement"</span>;
+    <span class="code-type">bool</span> codeRishtaConnected = <span class="code-keyword">true</span>;
+};
+
+<span class="code-type">void</span> <span class="code-func">solveLifeProblems</span>(<span class="code-type">Student</span> s) {
+    <span class="code-keyword">if</span> (s.codeRishtaConnected) {
+        cout &lt;&lt; <span class="code-string">"Concept Clarity achieved!\n"</span>;
+        cout &lt;&lt; <span class="code-string">"Path: DSA -> Core CS -> Placements\n"</span>;
+    }
+}
+
+<span class="code-type">int</span> <span class="code-func">main</span>() {
+    <span class="code-type">Student</span> you;
+    <span class="code-func">solveLifeProblems</span>(you);
+    <span class="code-keyword">return</span> <span class="code-number">0</span>;
+}</code></pre>
+                        </div>
+                    </div>
+                    <div class="floating-badge dsa-float">DSA</div>
+                    <div class="floating-badge oop-float">OOPs</div>
+                    <div class="floating-badge web-float">Web Dev</div>
+                </div>
+            </div>
+            <!-- Decorative Background Grid elements -->
+            <div class="glow-bg-orb orb-1"></div>
+            <div class="glow-bg-orb orb-2"></div>
+        </section>
+
+        <!-- Stats Section -->
+        <section class="stats-section">
+            <div class="stats-container">
+                <div class="stat-card">
+                    <div class="stat-num" data-val="5000">0+</div>
+                    <div class="stat-label">Students Mentored</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-num" data-val="120">0+</div>
+                    <div class="stat-label">DSA Standard Problems solved</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-num" data-val="15">0+</div>
+                    <div class="stat-label">Real World Projects Built</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-num" data-val="100">0%</div>
+                    <div class="stat-label">Concept Clarity Guarantee</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Courses Section -->
+        <section id="courses" class="courses-section">
+            <div class="section-header">
+                <span class="section-tag">BOOST YOUR CAREER</span>
+                <h2 class="section-title">Our Premium Learning Curriculums</h2>
+                <p class="section-desc">Handcrafted courses structured specifically for college semesters, off-campus placements, and developer boots-camp.</p>
+            </div>
+            <div class="courses-grid">
+                <!-- Card 1: DSA -->
+                <div class="course-card">
+                    <div class="card-glow"></div>
+                    <div class="course-tag tag-orange">Bestseller</div>
+                    <div class="course-icon">🌳</div>
+                    <h3 class="course-name">Mastering Data Structures & Algorithms</h3>
+                    <p class="course-text">Comprehensive path from Arrays and Recursion to Trees, Graphs, and Advanced Dynamic Programming. Includes 150+ handpicked interview questions.</p>
+                    <ul class="course-features-list">
+                        <li>120+ Coding exercises</li>
+                        <li>C++ / Java / Python implementations</li>
+                        <li>Weekly live doubt clearing</li>
+                    </ul>
+                    <div class="course-footer">
+                        <span class="course-duration">⏳ 4 Months</span>
+                        <a href="#contact" class="btn btn-card">View Details</a>
+                    </div>
+                </div>
+
+                <!-- Card 2: DBMS -->
+                <div class="course-card">
+                    <div class="card-glow"></div>
+                    <div class="course-tag tag-yellow">Core CS</div>
+                    <div class="course-icon">💾</div>
+                    <h3 class="course-name">Database Management Systems & SQL</h3>
+                    <p class="course-text">Deep dive into Entity-Relationship models, relational algebra, SQL query drills, normalization theory (1NF to BCNF), and concurrency transaction (ACID) control.</p>
+                    <ul class="course-features-list">
+                        <li>50+ Practical SQL query challenges</li>
+                        <li>Normalization & Schema designing drills</li>
+                        <li>GATE & UGC NET syllabus targeted</li>
+                    </ul>
+                    <div class="course-footer">
+                        <span class="course-duration">⏳ 2 Months</span>
+                        <a href="#contact" class="btn btn-card">View Details</a>
+                    </div>
+                </div>
+
+                <!-- Card 3: OS -->
+                <div class="course-card">
+                    <div class="card-glow"></div>
+                    <div class="course-tag tag-cream">Core CS</div>
+                    <div class="course-icon">⚙️</div>
+                    <h3 class="course-name">Operating Systems & Linux Basics</h3>
+                    <p class="course-text">Learn process management, CPU scheduling, thread synchronization mechanisms (Semaphores/Mutex), deadlocks, virtual paging memory, and Linux file systems.</p>
+                    <ul class="course-features-list">
+                        <li>Process scheduling simulations</li>
+                        <li>Memory allocation models</li>
+                        <li>Threading & synchronization practices</li>
+                    </ul>
+                    <div class="course-footer">
+                        <span class="course-duration">⏳ 2 Months</span>
+                        <a href="#contact" class="btn btn-card">View Details</a>
+                    </div>
+                </div>
+
+                <!-- Card 4: Computer Networks -->
+                <div class="course-card">
+                    <div class="card-glow"></div>
+                    <div class="course-tag tag-orange">Core CS</div>
+                    <div class="course-icon">🌐</div>
+                    <h3 class="course-name">Computer Networks & Web Security</h3>
+                    <p class="course-text">Explore the 7 layers of OSI & TCP/IP, IP addressing math (CIDR/Subnets), core routing protocols, socket connections, TCP congestion control, and network security cryptosystems.</p>
+                    <ul class="course-features-list">
+                        <li>Subnetting mathematical practices</li>
+                        <li>Protocol architecture mappings</li>
+                        <li>Socket programming demonstrations</li>
+                    </ul>
+                    <div class="course-footer">
+                        <span class="course-duration">⏳ 1.5 Months</span>
+                        <a href="#contact" class="btn btn-card">View Details</a>
+                    </div>
+                </div>
+
+                <!-- Card 5: TOC & Compiler -->
+                <div class="course-card">
+                    <div class="card-glow"></div>
+                    <div class="course-tag tag-yellow">GATE Spec</div>
+                    <div class="course-icon">🔀</div>
+                    <h3 class="course-name">Theory of Computation & Compiler Design</h3>
+                    <p class="course-text">Complete coverage of DFA/NFA machines, Turing machines, Context-Free grammars, parser table construction (LL/LR), semantic syntax analysis, and intermediate code generation.</p>
+                    <ul class="course-features-list">
+                        <li>Finite Automata parsing loops</li>
+                        <li>Parse table construction exercises</li>
+                        <li>Compiler optimization techniques</li>
+                    </ul>
+                    <div class="course-footer">
+                        <span class="course-duration">⏳ 2 Months</span>
+                        <a href="#contact" class="btn btn-card">View Details</a>
+                    </div>
+                </div>
+
+                <!-- Card 6: Digital & COA -->
+                <div class="course-card featured-course">
+                    <div class="card-glow"></div>
+                    <div class="course-tag tag-orange">GATE Spec</div>
+                    <div class="course-icon">📟</div>
+                    <h3 class="course-name">Digital Logic & Computer Architecture (COA)</h3>
+                    <p class="course-text">Understand Boolean algebra, K-Map minimizations, combinational & sequential circuit counters, CPU pipelining architecture, cache mapping formulas, and memory hierarchy organization.</p>
+                    <ul class="course-features-list">
+                        <li>Logic gate circuit designs</li>
+                        <li>Cache speedup & pipelining math</li>
+                        <li>Instruction set architectures (ISA)</li>
+                    </ul>
+                    <div class="course-footer">
+                        <span class="course-duration">⏳ 2 Months</span>
+                        <a href="#contact" class="btn btn-primary">Enroll Now</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Interactive Roadmap Section -->
+        <section id="roadmap" class="roadmap-section">
+            <div class="section-header">
+                <span class="section-tag">SMART ROADMAPS</span>
+                <h2 class="section-title">Select Your Learning Goal</h2>
+                <p class="section-desc">Not sure where to start? Pick your dream objective below, and let us show you your step-by-step roadmap.</p>
+            </div>
+            
+            <div class="roadmap-toggle-container">
+                <button class="roadmap-btn active" data-target="placement">Placement Target</button>
+                <button class="roadmap-btn" data-target="webdev">Full-Stack Developer</button>
+                <button class="roadmap-btn" data-target="fundamentals">College Exam Ranker</button>
+            </div>
+
+            <!-- Dynamic Timelines -->
+            <div class="roadmap-timeline-box">
+                <!-- Timeline 1: Placement Target -->
+                <div class="timeline active" id="timeline-placement">
+                    <div class="timeline-item">
+                        <div class="timeline-dot">1</div>
+                        <div class="timeline-content">
+                            <h4>Phase 1: Programming Basics & OOPs</h4>
+                            <p>Pick one language (C++ or Java). Learn basic control flow, functions, loops, pointers, and object-oriented fundamentals.</p>
+                            <span class="timeline-duration">Estimated time: 4 Weeks</span>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-dot">2</div>
+                        <div class="timeline-content">
+                            <h4>Phase 2: Core DSA concepts</h4>
+                            <p>Master linear structures (Linked Lists, Stacks, Queues), Recursion, Sorting, Searching, and Hashing. Solve 50+ problems.</p>
+                            <span class="timeline-duration">Estimated time: 6 Weeks</span>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-dot">3</div>
+                        <div class="timeline-content">
+                            <h4>Phase 3: Advanced Data Structures</h4>
+                            <p>Deep-dive into Trees, Graphs, Heaps, and Dynamic Programming. Tackle complex competitive problems.</p>
+                            <span class="timeline-duration">Estimated time: 6 Weeks</span>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-dot">4</div>
+                        <div class="timeline-content">
+                            <h4>Phase 4: Interview & Core Prep</h4>
+                            <p>Revise Core CS Fundamentals (DBMS/SQL, OS, Networking). Build 2 development projects. Participate in mock interviews.</p>
+                            <span class="timeline-duration">Estimated time: 4 Weeks</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Timeline 2: Web Developer -->
+                <div class="timeline" id="timeline-webdev">
+                    <div class="timeline-item">
+                        <div class="timeline-dot">1</div>
+                        <div class="timeline-content">
+                            <h4>Phase 1: Advanced UI & Core JS</h4>
+                            <p>Master HTML5, semantic tags, CSS3 layouts (Flexbox, CSS Grid), responsive designs, animations, and DOM manipulation in Vanilla JS.</p>
+                            <span class="timeline-duration">Estimated time: 5 Weeks</span>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-dot">2</div>
+                        <div class="timeline-content">
+                            <h4>Phase 2: Frontend Frameworks (React)</h4>
+                            <p>Learn React JS, components, state management, hooks, routing, API integrations, and state libraries (Redux/Zustand).</p>
+                            <span class="timeline-duration">Estimated time: 6 Weeks</span>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-dot">3</div>
+                        <div class="timeline-content">
+                            <h4>Phase 3: Backend & Database Engineering</h4>
+                            <p>Build API backends with Node.js, Express, and databases (MongoDB/PostgreSQL). Learn JWT authentication and REST standards.</p>
+                            <span class="timeline-duration">Estimated time: 5 Weeks</span>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-dot">4</div>
+                        <div class="timeline-content">
+                            <h4>Phase 4: Capstone Deployments</h4>
+                            <p>Develop, deploy, and scale 3 real-world web apps. Learn Docker, Git, hosting (Vercel, AWS), and performance tuning.</p>
+                            <span class="timeline-duration">Estimated time: 4 Weeks</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Timeline 3: College Exam Ranker -->
+                <div class="timeline" id="timeline-fundamentals">
+                    <div class="timeline-item">
+                        <div class="timeline-dot">1</div>
+                        <div class="timeline-content">
+                            <h4>Phase 1: Operating Systems & Linux basics</h4>
+                            <p>Understand processes, scheduling algorithms, multi-threading, deadlocks, and memory management (paging/virtual memory).</p>
+                            <span class="timeline-duration">Estimated time: 3 Weeks</span>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-dot">2</div>
+                        <div class="timeline-content">
+                            <h4>Phase 2: DBMS & SQL Queries</h4>
+                            <p>Master Database schemas, ER models, Normalization (1NF, 2NF, 3NF, BCNF), transactions (ACID properties), and SQL query writing.</p>
+                            <span class="timeline-duration">Estimated time: 3 Weeks</span>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-dot">3</div>
+                        <div class="timeline-content">
+                            <h4>Phase 3: Computer Networks</h4>
+                            <p>Complete OSI & TCP/IP layer protocols (IP addressing, routing, subnetting, TCP vs UDP, DNS, and HTTP).</p>
+                            <span class="timeline-duration">Estimated time: 2 Weeks</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Live Interactive Visualizers Section -->
+        <section id="visualizer" class="visualizer-section">
+            <div class="section-header">
+                <span class="section-tag">LIVE DEMONSTRATION</span>
+                <h2 class="section-title">Interactive Visualizers</h2>
+                <p class="section-desc">Experience our intuitive teaching method. Interact with live simulations of complex DSA algorithms and core CS concepts!</p>
+            </div>
+
+            <div class="visualizers-grid">
+                <!-- Card 1: AlgoVisuals (DSA) -->
+                <div class="visualizer-container" id="dsa-visualizer-container">
+                    <div class="visualizer-controls">
+                        <button id="btn-generate" class="btn btn-secondary">New Array</button>
+                        
+                        <div class="control-group">
+                            <label for="algo-select">Algorithm:</label>
+                            <select id="algo-select">
+                                <option value="bubble">Bubble Sort</option>
+                                <option value="selection">Selection Sort</option>
+                                <option value="insertion">Insertion Sort</option>
+                                <option value="merge">Merge Sort</option>
+                                <option value="quick">Quick Sort</option>
+                                <option value="linear">Linear Search</option>
+                                <option value="binary">Binary Search</option>
+                            </select>
+                        </div>
+    
+                        <div class="control-group">
+                            <label for="custom-array-input">Custom:</label>
+                            <input type="text" id="custom-array-input" placeholder="e.g. 35, 12, 60" class="custom-arr-box">
+                        </div>
+    
+                        <div class="control-group hidden" id="search-target-wrapper">
+                            <label for="search-target">Target:</label>
+                            <input type="number" id="search-target" value="45" min="1" max="95" class="search-val-box">
+                        </div>
+                        
+                        <div class="control-group">
+                            <label for="speed-select">Speed:</label>
+                            <select id="speed-select">
+                                <option value="800">Slow</option>
+                                <option value="400" selected>Normal</option>
+                                <option value="100">Fast</option>
+                            </select>
+                        </div>
+    
+                        <button id="btn-mute" class="btn btn-secondary">🔊 Sound On</button>
+                        
+                        <div class="debug-btn-group">
+                            <button id="btn-sort" class="btn btn-primary btn-glow">Start</button>
+                            <button id="btn-pause" class="btn btn-secondary hidden">⏸️ Pause</button>
+                            <button id="btn-step" class="btn btn-secondary hidden">⏭️ Step</button>
+                        </div>
+                    </div>
+    
+                    <!-- Visualizer Stats Counter Bar -->
+                    <div class="visualizer-stats-bar">
+                        <div class="v-stat-item">Comparisons: <span id="v-stat-comparisons" class="highlight-text bold">0</span></div>
+                        <div class="v-stat-item">Swaps/Shifts: <span id="v-stat-swaps" class="highlight-text bold">0</span></div>
+                        <div class="v-stat-item">Time Complexity: <span id="v-stat-time" class="highlight-text bold">O(N²)</span></div>
+                        <div class="v-stat-item">Space Complexity: <span id="v-stat-space" class="highlight-text bold">O(1)</span></div>
+                    </div>
+    
+                    <div class="visualizer-display-wrapper">
+                        <div id="array-container" class="array-container">
+                            <!-- Bars will be generated dynamically by JS -->
+                        </div>
+                    </div>
+    
+                    <div class="visualizer-terminal">
+                        <div class="terminal-header">
+                            <span class="terminal-dot"></span>
+                            <span class="terminal-dot"></span>
+                            <span class="terminal-dot"></span>
+                            <span class="terminal-title">AlgoVisuals Trace</span>
+                        </div>
+                        <div class="terminal-body">
+                            <div class="code-trace" id="bubble-trace-code">
+                                <div class="code-line" id="line-1">for (int i = 0; i &lt; n - 1; i++) {</div>
+                                <div class="code-line" id="line-2">&nbsp;&nbsp;&nbsp;&nbsp;for (int j = 0; j &lt; n - i - 1; j++) {</div>
+                                <div class="code-line" id="line-3">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;if (arr[j] &gt; arr[j+1]) {</div>
+                                <div class="code-line" id="line-4">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;swap(arr[j], arr[j+1]);</div>
+                                <div class="code-line" id="line-5">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;}</div>
+                                <div class="code-line" id="line-6">&nbsp;&nbsp;&nbsp;&nbsp;}</div>
+                                <div class="code-line" id="line-7">}</div>
+                            </div>
+                            <div class="code-trace hidden" id="selection-trace-code">
+                                <div class="code-line" id="s-line-1">for (int i = 0; i &lt; n - 1; i++) {</div>
+                                <div class="code-line" id="s-line-2">&nbsp;&nbsp;&nbsp;&nbsp;int min_idx = i;</div>
+                                <div class="code-line" id="s-line-3">&nbsp;&nbsp;&nbsp;&nbsp;for (int j = i + 1; j &lt; n; j++) {</div>
+                                <div class="code-line" id="s-line-4">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;if (arr[j] &lt; arr[min_idx]) min_idx = j;</div>
+                                <div class="code-line" id="s-line-5">&nbsp;&nbsp;&nbsp;&nbsp;}</div>
+                                <div class="code-line" id="s-line-6">&nbsp;&nbsp;&nbsp;&nbsp;swap(arr[min_idx], arr[i]);</div>
+                                <div class="code-line" id="s-line-7">}</div>
+                            </div>
+                            <div class="code-trace hidden" id="insertion-trace-code">
+                                <div class="code-line" id="i-line-1">for (int i = 1; i &lt; n; i++) {</div>
+                                <div class="code-line" id="i-line-2">&nbsp;&nbsp;&nbsp;&nbsp;int key = arr[i];</div>
+                                <div class="code-line" id="i-line-3">&nbsp;&nbsp;&nbsp;&nbsp;int j = i - 1;</div>
+                                <div class="code-line" id="i-line-4">&nbsp;&nbsp;&nbsp;&nbsp;while (j &gt;= 0 &amp;&amp; arr[j] &gt; key) {</div>
+                                <div class="code-line" id="i-line-5">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;arr[j + 1] = arr[j];</div>
+                                <div class="code-line" id="i-line-6">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;j--;</div>
+                                <div class="code-line" id="i-line-7">&nbsp;&nbsp;&nbsp;&nbsp;}</div>
+                                <div class="code-line" id="i-line-8">&nbsp;&nbsp;&nbsp;&nbsp;arr[j + 1] = key;</div>
+                                <div class="code-line" id="i-line-9">}</div>
+                            </div>
+                            <div class="code-trace hidden" id="merge-trace-code">
+                                <div class="code-line" id="m-line-1">void mergeSort(int arr[], int l, int r) {</div>
+                                <div class="code-line" id="m-line-2">&nbsp;&nbsp;&nbsp;&nbsp;if (l &lt; r) {</div>
+                                <div class="code-line" id="m-line-3">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;int m = l + (r - l) / 2;</div>
+                                <div class="code-line" id="m-line-4">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;mergeSort(arr, l, m);</div>
+                                <div class="code-line" id="m-line-5">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;mergeSort(arr, m + 1, r);</div>
+                                <div class="code-line" id="m-line-6">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;merge(arr, l, m, r);</div>
+                                <div class="code-line" id="m-line-7">&nbsp;&nbsp;&nbsp;&nbsp;}</div>
+                                <div class="code-line" id="m-line-8">}</div>
+                            </div>
+                            <div class="code-trace hidden" id="quick-trace-code">
+                                <div class="code-line" id="q-line-1">void quickSort(int arr[], int low, int high) {</div>
+                                <div class="code-line" id="q-line-2">&nbsp;&nbsp;&nbsp;&nbsp;if (low &lt; high) {</div>
+                                <div class="code-line" id="q-line-3">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;int pi = partition(arr, low, high);</div>
+                                <div class="code-line" id="q-line-4">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;quickSort(arr, low, pi - 1);</div>
+                                <div class="code-line" id="q-line-5">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;quickSort(pi + 1, high);</div>
+                                <div class="code-line" id="q-line-6">&nbsp;&nbsp;&nbsp;&nbsp;}</div>
+                                <div class="code-line" id="q-line-7">}</div>
+                            </div>
+                            <div class="code-trace hidden" id="linear-trace-code">
+                                <div class="code-line" id="l-line-1">int linearSearch(int arr[], int n, int key) {</div>
+                                <div class="code-line" id="l-line-2">&nbsp;&nbsp;&nbsp;&nbsp;for (int i = 0; i &lt; n; i++) {</div>
+                                <div class="code-line" id="l-line-3">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;if (arr[i] == key) {</div>
+                                <div class="code-line" id="l-line-4">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;return i; // Found</div>
+                                <div class="code-line" id="l-line-5">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;}</div>
+                                <div class="code-line" id="l-line-6">&nbsp;&nbsp;&nbsp;&nbsp;}</div>
+                                <div class="code-line" id="l-line-7">&nbsp;&nbsp;&nbsp;&nbsp;return -1; // Not Found</div>
+                                <div class="code-line" id="l-line-8">}</div>
+                            </div>
+                            <div class="code-trace hidden" id="binary-trace-code">
+                                <div class="code-line" id="b-line-1">int binarySearch(int arr[], int l, int r, int key) {</div>
+                                <div class="code-line" id="b-line-2">&nbsp;&nbsp;&nbsp;&nbsp;while (l &lt;= r) {</div>
+                                <div class="code-line" id="b-line-3">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;int m = l + (r - l) / 2;</div>
+                                <div class="code-line" id="b-line-4">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;if (arr[m] == key) return m;</div>
+                                <div class="code-line" id="b-line-5">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;if (arr[m] &lt; key) l = m + 1;</div>
+                                <div class="code-line" id="b-line-6">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;else r = m - 1;</div>
+                                <div class="code-line" id="b-line-7">&nbsp;&nbsp;&nbsp;&nbsp;}</div>
+                                <div class="code-line" id="b-line-8">&nbsp;&nbsp;&nbsp;&nbsp;return -1;</div>
+                                <div class="code-line" id="b-line-9">}</div>
+                            </div>
+                            <div class="terminal-status" id="visualizer-status">
+                                Click 'Start' to begin sorting or searching.
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 2: DevRishta Interactive (Networks) -->
+                <div class="visualizer-container" id="network-visualizer-container">
+                    <div class="visualizer-controls">
+                        <div class="control-group">
+                            <label for="topology-select">Topology:</label>
+                            <select id="topology-select">
+                                <option value="star">Star Topology</option>
+                                <option value="ring">Ring Topology</option>
+                                <option value="bus">Bus Topology</option>
+                                <option value="mesh">Mesh Topology</option>
+                            </select>
+                        </div>
+
+                        <div class="control-group">
+                            <label for="sender-select">From:</label>
+                            <select id="sender-select">
+                                <option value="client-a">Client A</option>
+                                <option value="client-b">Client B</option>
+                            </select>
+                        </div>
+
+                        <div class="control-group">
+                            <label for="receiver-select">To:</label>
+                            <select id="receiver-select">
+                                <option value="server" selected>Server</option>
+                                <option value="router">Router</option>
+                            </select>
+                        </div>
+
+                        <div class="control-group">
+                            <label for="net-speed-select">Speed:</label>
+                            <select id="net-speed-select">
+                                <option value="1200">Slow</option>
+                                <option value="700" selected>Normal</option>
+                                <option value="300">Fast</option>
+                            </select>
+                        </div>
+
+                        <button id="btn-send-packet" class="btn btn-primary btn-glow">Send Packet</button>
+                    </div>
+
+                    <!-- Network Stats Counter Bar -->
+                    <div class="visualizer-stats-bar">
+                        <div class="v-stat-item">Hops: <span id="n-stat-hops" class="highlight-text bold">0</span></div>
+                        <div class="v-stat-item">Latency: <span id="n-stat-latency" class="highlight-text bold">0ms</span></div>
+                        <div class="v-stat-item">Collision: <span id="n-stat-collision" class="highlight-text bold">None</span></div>
+                        <div class="v-stat-item">Protocol: <span id="n-stat-protocol" class="highlight-text bold">Ethernet (CSMA/CD)</span></div>
+                    </div>
+
+                    <!-- Network Canvas Area -->
+                    <div class="topology-canvas" id="topology-canvas">
+                        <svg id="topology-svg"></svg>
+                        
+                        <!-- Network Nodes -->
+                        <div class="network-node" id="node-client-a">🖥️
+                            <span class="network-node-label">Client A</span>
+                        </div>
+                        <div class="network-node" id="node-client-b">💻
+                            <span class="network-node-label">Client B</span>
+                        </div>
+                        <div class="network-node" id="node-central">🖧
+                            <span class="network-node-label" id="label-central">Switch</span>
+                        </div>
+                        <div class="network-node" id="node-router">🌐
+                            <span class="network-node-label">Router</span>
+                        </div>
+                        <div class="network-node" id="node-server">🖳
+                            <span class="network-node-label">Server</span>
+                        </div>
+
+                        <!-- Animated Packet -->
+                        <div class="packet" id="network-packet"></div>
+                    </div>
+
+                    <div class="visualizer-terminal">
+                        <div class="terminal-header">
+                            <span class="terminal-dot"></span>
+                            <span class="terminal-dot"></span>
+                            <span class="terminal-dot"></span>
+                            <span class="terminal-title">DevRishta Net Trace</span>
+                        </div>
+                        <div class="terminal-body" style="height: 105px; overflow-y: auto; font-family: monospace;">
+                            <div id="network-terminal-log">
+                                <!-- Logs will appear here dynamically -->
+                            </div>
+                            <div class="terminal-status" id="network-status" style="border-top: none; padding-top: 0;">
+                                Ready to simulate packet routing. Select a topology and click 'Send Packet'.
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 3: LogicLoops (Loops Visualizer) -->
+                <div class="visualizer-container" id="logicloops-container">
+                    <div class="visualizer-controls">
+                        <div class="control-group">
+                            <label for="loop-pattern-select">Pattern:</label>
+                            <select id="loop-pattern-select">
+                                <option value="pyramid">Half Pyramid</option>
+                                <option value="inverted">Inverted Triangle</option>
+                                <option value="square">Square Frame</option>
+                            </select>
+                        </div>
+
+                        <div class="control-group">
+                            <label for="loop-rows-select">Rows (N):</label>
+                            <select id="loop-rows-select">
+                                <option value="4" selected>4 Rows</option>
+                                <option value="5">5 Rows</option>
+                                <option value="6">6 Rows</option>
+                            </select>
+                        </div>
+
+                        <div class="control-group">
+                            <label for="loop-speed-select">Speed:</label>
+                            <select id="loop-speed-select">
+                                <option value="800">Slow</option>
+                                <option value="400" selected>Normal</option>
+                                <option value="150">Fast</option>
+                            </select>
+                        </div>
+
+                        <button id="btn-draw-loops" class="btn btn-primary btn-glow">Draw Pattern</button>
+                    </div>
+
+                    <!-- LogicLoops Stats Bar -->
+                    <div class="visualizer-stats-bar">
+                        <div class="v-stat-item">Row (i): <span id="loop-stat-i" class="highlight-text bold">0</span></div>
+                        <div class="v-stat-item">Col (j): <span id="loop-stat-j" class="highlight-text bold">0</span></div>
+                        <div class="v-stat-item">Print: <span id="loop-stat-char" class="highlight-text bold">None</span></div>
+                        <div class="v-stat-item">Complexity: <span class="highlight-text bold">O(N²)</span></div>
+                    </div>
+
+                    <!-- Loops Console Display -->
+                    <div class="loops-console" id="loops-console">
+                        <!-- Rows of geometric pattern characters will fade in here -->
+                    </div>
+
+                    <!-- Trace Terminal -->
+                    <div class="visualizer-terminal">
+                        <div class="terminal-header">
+                            <span class="terminal-dot"></span>
+                            <span class="terminal-dot"></span>
+                            <span class="terminal-dot"></span>
+                            <span class="terminal-title">LogicLoops Trace</span>
+                        </div>
+                        <div class="terminal-body">
+                            <div class="code-trace" id="loop-trace-code">
+                                <div class="code-line" id="lp-line-1">for (int i = 1; i &lt;= n; i++) {</div>
+                                <div class="code-line" id="lp-line-2">&nbsp;&nbsp;&nbsp;&nbsp;for (int j = 1; j &lt;= n; j++) {</div>
+                                <div class="code-line" id="lp-line-3">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;if (shouldPrint(i, j)) cout &lt;&lt; "*";</div>
+                                <div class="code-line" id="lp-line-4">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;else cout &lt;&lt; " ";</div>
+                                <div class="code-line" id="lp-line-5">&nbsp;&nbsp;&nbsp;&nbsp;}</div>
+                                <div class="code-line" id="lp-line-6">&nbsp;&nbsp;&nbsp;&nbsp;cout &lt;&lt; endl;</div>
+                                <div class="code-line" id="lp-line-7">}</div>
+                            </div>
+                            <div class="terminal-status" id="loop-status">
+                                Ready to draw. Select parameters and click 'Draw Pattern'.
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 4: WebCraft Animate (CSS Box Model) -->
+                <div class="visualizer-container" id="webcraft-container">
+                    <div class="visualizer-controls">
+                        <div class="control-group">
+                            <label for="slider-margin">Margin:</label>
+                            <input type="range" id="slider-margin" min="0" max="30" value="10" style="width: 60px;">
+                        </div>
+
+                        <div class="control-group">
+                            <label for="slider-padding">Padding:</label>
+                            <input type="range" id="slider-padding" min="0" max="30" value="12" style="width: 60px;">
+                        </div>
+
+                        <div class="control-group">
+                            <label for="slider-border">Border:</label>
+                            <input type="range" id="slider-border" min="0" max="12" value="2" style="width: 50px;">
+                        </div>
+
+                        <div class="control-group">
+                            <label for="select-sizing">Box-Sizing:</label>
+                            <select id="select-sizing" style="padding: 0.25rem 0.5rem;">
+                                <option value="content-box">content-box</option>
+                                <option value="border-box">border-box</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <!-- WebCraft Stats Bar -->
+                    <div class="visualizer-stats-bar">
+                        <div class="v-stat-item">Base Width: <span class="highlight-text bold">100px</span></div>
+                        <div class="v-stat-item">Base Height: <span class="highlight-text bold">45px</span></div>
+                        <div class="v-stat-item">Total Width: <span id="wc-total-width" class="highlight-text bold">148px</span></div>
+                        <div class="v-stat-item">Total Height: <span id="wc-total-height" class="highlight-text bold">93px</span></div>
+                    </div>
+
+                    <!-- Concentric Box Model Preview -->
+                    <div class="box-model-container">
+                        <div class="box-margin" id="preview-margin">
+                            <div class="box-border" id="preview-border">
+                                <div class="box-padding" id="preview-padding">
+                                    <div class="box-content" id="preview-content">
+                                        <span class="box-model-label">Content</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Calculation Trace Terminal -->
+                    <div class="visualizer-terminal">
+                        <div class="terminal-header">
+                            <span class="terminal-dot"></span>
+                            <span class="terminal-dot"></span>
+                            <span class="terminal-dot"></span>
+                            <span class="terminal-title">WebCraft Calculator Formulas</span>
+                        </div>
+                        <div class="terminal-body" style="height: 100px; font-family: monospace;">
+                            <div class="equation-box">
+                                <div class="equation-line" id="wc-formula-w">Width = Content(100) + 2*(Padding(12) + Border(2) + Margin(10))</div>
+                                <div class="equation-line" id="wc-formula-h">Height = Content(45) + 2*(Padding(12) + Border(2) + Margin(10))</div>
+                                <div class="terminal-status" id="webcraft-status" style="border-top: none; padding-top: 0.5rem; color: var(--secondary);">
+                                    Box-sizing is content-box. Padding & Border add to outer dimension.
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 5: NeuralLink (Neural Network Layer Visualizer) -->
+                <div class="visualizer-container" id="neurallink-container">
+                    <div class="visualizer-controls">
+                        <div class="control-group">
+                            <label for="nn-inputs">Inputs (X):</label>
+                            <select id="nn-inputs">
+                                <option value="2" selected>2 Inputs</option>
+                                <option value="3">3 Inputs</option>
+                            </select>
+                        </div>
+
+                        <div class="control-group">
+                            <label for="nn-hidden">Hidden Nodes:</label>
+                            <select id="nn-hidden">
+                                <option value="3" selected>3 Neurons</option>
+                                <option value="4">4 Neurons</option>
+                            </select>
+                        </div>
+
+                        <div class="control-group">
+                            <label for="nn-activation">Activation:</label>
+                            <select id="nn-activation">
+                                <option value="sigmoid" selected>Sigmoid</option>
+                                <option value="relu">ReLU</option>
+                                <option value="tanh">Tanh</option>
+                            </select>
+                        </div>
+
+                        <button id="btn-run-nn" class="btn btn-primary btn-glow">Forward Pass</button>
+                    </div>
+
+                    <!-- NeuralLink Stats Bar -->
+                    <div class="visualizer-stats-bar">
+                        <div class="v-stat-item">Inputs (X): <span id="nn-stat-input" class="highlight-text bold">0.5, 0.8</span></div>
+                        <div class="v-stat-item">Hidden Sum (z1): <span id="nn-stat-sum" class="highlight-text bold">0.00</span></div>
+                        <div class="v-stat-item">Activation (a1): <span id="nn-stat-act" class="highlight-text bold">0.00</span></div>
+                        <div class="v-stat-item">Output Prediction (ŷ): <span id="nn-stat-output" class="highlight-text bold">0.00</span></div>
+                    </div>
+
+                    <!-- Neural Canvas SVG Display -->
+                    <div class="neural-canvas" id="neural-canvas">
+                        <svg id="neural-svg">
+                            <!-- Paths will be drawn here -->
+                        </svg>
+                        <div id="neural-nodes-wrapper">
+                            <!-- Nodes divs will be absolute positioned here -->
+                        </div>
+                    </div>
+
+                    <!-- Trace Terminal -->
+                    <div class="visualizer-terminal">
+                        <div class="terminal-header">
+                            <span class="terminal-dot"></span>
+                            <span class="terminal-dot"></span>
+                            <span class="terminal-dot"></span>
+                            <span class="terminal-title">NeuralLink Forward Propagation Trace</span>
+                        </div>
+                        <div class="terminal-body" style="height: 105px; font-family: monospace;">
+                            <div class="code-trace" id="nn-trace-code">
+                                <div class="code-line" id="nn-line-1">1. z_h = weights_ih * inputs + bias_h;</div>
+                                <div class="code-line" id="nn-line-2">2. a_h = activation_function(z_h);</div>
+                                <div class="code-line" id="nn-line-3">3. z_o = weights_ho * a_h + bias_o;</div>
+                                <div class="code-line" id="nn-line-4">4. output = activation_function(z_o);</div>
+                            </div>
+                            <div class="terminal-status" id="nn-status">
+                                Ready to propagate. Select parameters and click 'Forward Pass'.
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 6: SQL Join Visualizer -->
+                <div class="visualizer-container" id="sqljoin-container">
+                    <div class="visualizer-controls">
+                        <div class="control-group">
+                            <label for="sql-join-select">JOIN Type:</label>
+                            <select id="sql-join-select" style="width: 140px;">
+                                <option value="inner" selected>INNER JOIN</option>
+                                <option value="left">LEFT JOIN</option>
+                                <option value="right">RIGHT JOIN</option>
+                                <option value="full">FULL OUTER JOIN</option>
+                            </select>
+                        </div>
+                        <button id="btn-run-sql" class="btn btn-primary btn-glow">Execute JOIN</button>
+                    </div>
+
+                    <!-- SQL Stats Bar -->
+                    <div class="visualizer-stats-bar">
+                        <div class="v-stat-item">Matched Rows: <span id="sql-stat-matched" class="highlight-text bold">0</span></div>
+                        <div class="v-stat-item">Unmatched Rows: <span id="sql-stat-unmatched" class="highlight-text bold">0</span></div>
+                        <div class="v-stat-item">Returned Rows: <span id="sql-stat-total" class="highlight-text bold">0</span></div>
+                        <div class="v-stat-item">DBMS Time: <span class="highlight-text bold">O(M+N)</span></div>
+                    </div>
+
+                    <!-- Venn Diagram Display -->
+                    <div class="sql-display-wrapper">
+                        <div class="venn-diagram-container">
+                            <div class="venn-circle venn-left" id="venn-left">
+                                <span class="venn-label left-label">Table A</span>
+                            </div>
+                            <div class="venn-circle venn-right" id="venn-right">
+                                <span class="venn-label right-label">Table B</span>
+                            </div>
+                            <div class="venn-intersection" id="venn-intersection"></div>
+                        </div>
+                    </div>
+
+                    <!-- SQL Code & Results Terminal -->
+                    <div class="visualizer-terminal">
+                        <div class="terminal-header">
+                            <span class="terminal-dot"></span>
+                            <span class="terminal-dot"></span>
+                            <span class="terminal-dot"></span>
+                            <span class="terminal-title">SQL Query execution & Result Table</span>
+                        </div>
+                        <div class="terminal-body" style="height: 115px; font-family: monospace; overflow-y: auto;">
+                            <div class="code-trace" id="sql-query-text" style="margin-bottom: 0.5rem; color: var(--primary-light); font-size: 0.74rem;">
+                                SELECT A.name, B.course FROM Students A INNER JOIN Enrollments B ON A.id = B.student_id;
+                            </div>
+                            <table class="sql-result-table" id="sql-result-table">
+                                <thead>
+                                    <tr>
+                                        <th>A.name</th>
+                                        <th>B.course</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <!-- Dynamic rows will render here -->
+                                </tbody>
+                            </table>
+                            <div class="terminal-status" id="sql-status" style="border-top: none; padding-top: 0.5rem;">
+                                Ready to join. Select JOIN type and click 'Execute JOIN'.
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CS Toolkit Section: Predictor & Quiz -->
+        <section id="toolkit" class="toolkit-section">
+            <div class="section-header">
+                <span class="section-tag">CS PREP TOOLKIT</span>
+                <h2 class="section-title">Interactive Prep Tools</h2>
+                <p class="section-desc">Try our free prep tools designed to estimate your opportunities and test your computer science knowledge daily.</p>
+            </div>
+            
+            <div class="grid-container toolkit-grid">
+                <!-- Predictor Card -->
+                <div class="toolkit-card predictor-card">
+                    <div class="card-glow"></div>
+                    <h3 class="toolkit-card-title">GATE/NET Admission Predictor</h3>
+                    <p class="toolkit-card-desc">Slide to enter your expected GATE marks to predict your score, rank range, and top M.Tech college opportunities.</p>
+                    
+                    <div class="predictor-controls">
+                        <div class="form-group">
+                            <label for="gate-marks-slider">Expected GATE Marks: <span id="marks-display" class="highlight-text">55</span>/100</label>
+                            <input type="range" id="gate-marks-slider" min="20" max="100" value="55" class="slider-input">
+                        </div>
+                        <div class="form-group">
+                            <label for="gate-category">Category</label>
+                            <select id="gate-category" class="select-input">
+                                <option value="general">General (General/EWS)</option>
+                                <option value="obc">OBC (Non-Creamy)</option>
+                                <option value="sc-st">SC / ST / PwD</option>
+                            </select>
+                        </div>
+                    </div>
+                    
+                    <div class="predictor-results">
+                        <div class="result-item">
+                            <span class="result-label">Predicted Score:</span>
+                            <span id="predicted-score" class="result-val highlight-text">~620/1000</span>
+                        </div>
+                        <div class="result-item">
+                            <span class="result-label">Estimated Rank:</span>
+                            <span id="predicted-rank" class="result-val highlight-text">~1200 - 1500</span>
+                        </div>
+                        <div class="result-item">
+                            <span class="result-label">Target Opportunities:</span>
+                            <span id="predicted-colleges" class="result-val">IIT Delhi (Specialized M.Tech), Top NITs, PSU Interviews</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- MCQ Quiz Card -->
+                <div class="toolkit-card quiz-card">
+                    <div class="card-glow"></div>
+                    <h3 class="toolkit-card-title">Daily CS Concept Challenge</h3>
+                    <p class="toolkit-card-desc">Test your understanding. New MCQ posted every 24 hours. Click an option to see the explanation!</p>
+                    
+                    <div class="quiz-question-box">
+                        <span class="quiz-subject-tag">Subject: Data Structures</span>
+                        <p class="quiz-question" id="quiz-question-text">What is the maximum number of nodes in a binary tree of height h (where root node is at height 0)?</p>
+                        
+                        <div class="quiz-options">
+                            <button class="quiz-opt-btn" data-correct="false">A) 2<sup>h</sup></button>
+                            <button class="quiz-opt-btn" data-correct="true">B) 2<sup>h+1</sup> - 1</button>
+                            <button class="quiz-opt-btn" data-correct="false">C) 2<sup>h-1</sup></button>
+                            <button class="quiz-opt-btn" data-correct="false">D) 2<sup>h</sup> - 1</button>
+                        </div>
+                        
+                        <div id="quiz-feedback" class="quiz-feedback-box hidden">
+                            <span id="quiz-feedback-status" class="feedback-status">Correct!</span>
+                            <p id="quiz-feedback-explanation" class="feedback-explanation">The maximum number of nodes in a binary tree of height h occurs when the tree is a full binary tree. The sum is 2^0 + 2^1 + ... + 2^h = 2^(h+1) - 1. E.g., for height 1, nodes = 3.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!-- Decorative Background Grid elements -->
+            <div class="glow-bg-orb orb-1"></div>
+        </section>
+
+        <!-- Testimonial Section -->
+        <section class="testimonial-section">
+            <div class="section-header">
+                <span class="section-tag">TESTIMONIALS</span>
+                <h2 class="section-title">Hear From Our Connected Students</h2>
+                <p class="section-desc">Read how CodeRishta helped college students bridge the gap between their college syllabus and final placements.</p>
+            </div>
+            
+            <div class="testimonial-slider-container">
+                <div class="testimonial-wrapper" id="testimonialWrapper">
+                    <!-- Slide 1 -->
+                    <div class="testimonial-slide">
+                        <div class="quote-mark">“</div>
+                        <p class="testimonial-text">As a Tier-3 college student, coding was intimidating. Ankush bhaiya explained binary search and dynamic programming using animations. The CS core course helped me clear the DBMS/OS rounds at TCS Digital!</p>
+                        <div class="student-info">
+                            <div class="student-avatar" style="background: linear-gradient(135deg, #FF6B4A, #E8B339)">RK</div>
+                            <div>
+                                <h4 class="student-name">Rishabh Kumar</h4>
+                                <span class="student-college">LPU - Placed at TCS Digital</span>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Slide 2 -->
+                    <div class="testimonial-slide">
+                        <div class="quote-mark">“</div>
+                        <p class="testimonial-text">The Web Dev Bootcamp here is highly practical. We built a real-world project in React/Node.js rather than cloning Netflix. I got an internship referral because of my portfolio.</p>
+                        <div class="student-info">
+                            <div class="student-avatar" style="background: linear-gradient(135deg, #E8B339, #F5F0E8)">SN</div>
+                            <div>
+                                <h4 class="student-name">Shreya Nandy</h4>
+                                <span class="student-college">KIIT - Software Dev Intern</span>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Slide 3 -->
+                    <div class="testimonial-slide">
+                        <div class="quote-mark">“</div>
+                        <p class="testimonial-text">Before studying DBMS and OS from CodeRishta, I used to memorize terms. The visual layouts and mock interview sheet changed everything. Cleared Google interviews on my first off-campus try!</p>
+                        <div class="student-info">
+                            <div class="student-avatar" style="background: linear-gradient(135deg, #FF6B4A, #F5F0E8)">AD</div>
+                            <div>
+                                <h4 class="student-name">Ayush Dixit</h4>
+                                <span class="student-college">IP University - Software Engineer</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="slider-controls">
+                    <button class="slider-dot active" data-slide="0" aria-label="Slide 1"></button>
+                    <button class="slider-dot" data-slide="1" aria-label="Slide 2"></button>
+                    <button class="slider-dot" data-slide="2" aria-label="Slide 3"></button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Free Resource Hub Dashboard Section -->
+        <section id="resources" class="resources-section">
+            <div class="section-header">
+                <span class="section-tag">FREE RESOURCE HUB</span>
+                <h2 class="section-title">Cheatsheets & Study Materials</h2>
+                <p class="section-desc">Access our premium revision notes and placement sheets compiled directly for quick last-minute preparations.</p>
+            </div>
+
+            <div class="resource-dashboard-mock">
+                <div class="dashboard-sidebar">
+                    <div class="sidebar-user">
+                        <div class="user-avatar">🎓</div>
+                        <div class="user-details">
+                            <h5>Guest Student</h5>
+                            <span>Free Access Active</span>
+                        </div>
+                    </div>
+                    <div class="sidebar-menu">
+                        <button class="side-btn active" data-res="dsa-notes">📌 DSA Notes</button>
+                        <button class="side-btn" data-res="db-notes">💾 DBMS & SQL</button>
+                        <button class="side-btn" data-res="os-notes">⚙️ OS Cheatsheet</button>
+                        <button class="side-btn" data-res="cn-notes">🌐 Computer Networks</button>
+                        <button class="side-btn" data-res="toc-notes">🔀 TOC & Compiler</button>
+                        <button class="side-btn" data-res="coa-notes">📟 Digital & COA</button>
+                        <button class="side-btn" data-res="math-notes">📐 Discrete Math</button>
+                        <button class="side-btn" data-res="gate-notes">🎓 GATE/NET mock sheet</button>
+                        <button class="side-btn" data-res="mock-simulator">🎯 Mock Reports</button>
+                    </div>
+                </div>
+                <div class="dashboard-content">
+                    <div id="res-dsa-notes" class="resource-panel active">
+                        <h3>DSA Quick Revision Notes</h3>
+                        <p>Complete set of 40 pages covering standard patterns (Sliding Window, Two Pointers, BFS/DFS, Tree Traversals, DP Knapsack).</p>
+                        <div class="panel-details">
+                            <span>📄 Format: PDF</span>
+                            <span>📥 Size: 4.8 MB</span>
+                            <span>⭐ Rating: 4.9/5 (1,200 votes)</span>
+                        </div>
+                        <button class="btn btn-primary btn-download" data-file="dsa-handbook.pdf">Download Notes</button>
+                    </div>
+                    
+                    <div id="res-db-notes" class="resource-panel">
+                        <h3>DBMS Key Revision Concepts</h3>
+                        <p>Perfect guide to master Database schemas, Normalization (1NF to BCNF), SQL queries, Joins, ACID transactions, and Indexing.</p>
+                        <div class="panel-details">
+                            <span>📄 Format: PDF</span>
+                            <span>📥 Size: 3.2 MB</span>
+                            <span>⭐ Rating: 4.8/5 (950 votes)</span>
+                        </div>
+                        <button class="btn btn-primary btn-download" data-file="dbms-cheatsheet.pdf">Download Notes</button>
+                    </div>
+
+                    <div id="res-os-notes" class="resource-panel">
+                        <h3>Operating Systems Revision Guide</h3>
+                        <p>Quick explanations of CPU scheduling algorithms, Semaphores vs Mutex, Banker's algorithm, Paging, and virtual memory management.</p>
+                        <div class="panel-details">
+                            <span>📄 Format: PDF</span>
+                            <span>📥 Size: 2.9 MB</span>
+                            <span>⭐ Rating: 4.7/5 (820 votes)</span>
+                        </div>
+                        <button class="btn btn-primary btn-download" data-file="os-guide.pdf">Download Notes</button>
+                    </div>
+
+                    <div id="res-cn-notes" class="resource-panel">
+                        <h3>Computer Networks Core Sheets</h3>
+                        <p>Summary sheets for OSI & TCP/IP protocols, IP addressing, Subnetting math, TCP vs UDP headers, DNS, HTTP, and routing protocols.</p>
+                        <div class="panel-details">
+                            <span>📄 Format: PDF</span>
+                            <span>📥 Size: 3.5 MB</span>
+                            <span>⭐ Rating: 4.8/5 (1,150 votes)</span>
+                        </div>
+                        <button class="btn btn-primary btn-download" data-file="cn-guide.pdf">Download Notes</button>
+                    </div>
+
+                    <div id="res-toc-notes" class="resource-panel">
+                        <h3>TOC & Compiler Design Handbooks</h3>
+                        <p>Detailed parsing sheets for LL(1), LR(1), LALR tables, DFA minimizations, grammars, syntax directed translations, and DAG graphs.</p>
+                        <div class="panel-details">
+                            <span>📄 Format: PDF</span>
+                            <span>📥 Size: 5.1 MB</span>
+                            <span>⭐ Rating: 4.9/5 (980 votes)</span>
+                        </div>
+                        <button class="btn btn-primary btn-download" data-file="toc-compiler-notes.pdf">Download Notes</button>
+                    </div>
+
+                    <div id="res-coa-notes" class="resource-panel">
+                        <h3>Digital Logic & COA Pointers</h3>
+                        <p>Review material for Cache mapping formulas, Pipelining speedups, Booth's multiplication, K-Maps, Counters, and multiplexers.</p>
+                        <div class="panel-details">
+                            <span>📄 Format: PDF</span>
+                            <span>📥 Size: 4.2 MB</span>
+                            <span>⭐ Rating: 4.8/5 (730 votes)</span>
+                        </div>
+                        <button class="btn btn-primary btn-download" data-file="coa-logic-sheets.pdf">Download Notes</button>
+                    </div>
+
+                    <div id="res-math-notes" class="resource-panel">
+                        <h3>Discrete Mathematics Theorems</h3>
+                        <p>Quick formulas of Set Theory, Relations, Group theory, Combinatorics, Graph Theory theorems (Eulerian/Hamiltonian), and recurrence formulas.</p>
+                        <div class="panel-details">
+                            <span>📄 Format: PDF</span>
+                            <span>📥 Size: 3.8 MB</span>
+                            <span>⭐ Rating: 4.9/5 (1,100 votes)</span>
+                        </div>
+                        <button class="btn btn-primary btn-download" data-file="discrete-math-summary.pdf">Download Notes</button>
+                    </div>
+
+                    <div id="res-gate-notes" class="resource-panel">
+                        <h3>GATE / UGC NET CS Mock Strategy Sheet</h3>
+                        <p>Master spreadsheet tracking previous year questions (PYQs) from 2015-2026 organized by subject with solutions and score weightage.</p>
+                        <div class="panel-details">
+                            <span>📄 Format: Google Sheet Link</span>
+                            <span>📥 Size: Online Doc</span>
+                            <span>⭐ Rating: 4.9/5 (2,400 votes)</span>
+                        </div>
+                        <button class="btn btn-primary btn-download" data-file="gate-net-strategy">Access Spreadsheet</button>
+                    </div>
+
+                    <div id="res-mock-simulator" class="resource-panel">
+                        <h3>Student Mock Interview Reports</h3>
+                        <p>Select a student profile below to view their dynamic scorecard and qualitative remarks from Mentor Ankush Kumar during mock placement sessions.</p>
+                        
+                        <div class="simulator-selector-group">
+                            <label for="mock-student-select">Select Student profile:</label>
+                            <select id="mock-student-select">
+                                <option value="rohan">Rohan Sharma (Target: Amazon SDE)</option>
+                                <option value="neha">Neha Verma (Target: UGC NET CS Rank)</option>
+                                <option value="vijay">Vijay Prasad (Target: GATE CSE Top 100)</option>
+                            </select>
+                        </div>
+                        
+                        <div class="simulator-scorecard">
+                            <div class="score-metric">
+                                <div class="metric-info">
+                                    <span>DSA & Coding Logic</span>
+                                    <span id="score-dsa" class="highlight-text">8.5/10</span>
+                                </div>
+                                <div class="metric-bar-bg">
+                                    <div id="bar-dsa" class="metric-bar" style="width: 85%"></div>
+                                </div>
+                            </div>
+                            <div class="score-metric">
+                                <div class="metric-info">
+                                    <span>OS, DBMS & Networks</span>
+                                    <span id="score-core" class="highlight-text">8.0/10</span>
+                                </div>
+                                <div class="metric-bar-bg">
+                                    <div id="bar-core" class="metric-bar" style="width: 80%"></div>
+                                </div>
+                            </div>
+                            <div class="score-metric">
+                                <div class="metric-info">
+                                    <span>System Design / Theory</span>
+                                    <span id="score-design" class="highlight-text">7.0/10</span>
+                                </div>
+                                <div class="metric-bar-bg">
+                                    <div id="bar-design" class="metric-bar" style="width: 70%"></div>
+                                </div>
+                            </div>
+                            
+                            <div class="simulator-feedback-box">
+                                <h5>Mentor Remarks:</h5>
+                                <p id="simulator-feedback-text">"Rohan's logic building in Tree traversals is solid. Needs to optimize recursion execution stack space. Web backend portfolio is well-built."</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Mentor Section -->
+        <section id="about" class="about-section">
+            <div class="grid-container about-grid">
+                <div class="about-image-wrapper">
+                    <!-- Styliized Mentor Card -->
+                    <div class="mentor-card">
+                        <div class="mentor-avatar-glow"></div>
+                        <div class="mentor-avatar-box">
+                            <span class="mentor-avatar-emoji">👨‍🏫</span>
+                        </div>
+                        <h3 class="mentor-name">Ankush Kumar</h3>
+                        <p class="mentor-tag">Founder & Mentor, CodeRishta</p>
+                        <div class="mentor-meta">
+                            <span>🎓 BCA | MCA | M.Tech</span>
+                            <span>📜 DOEACC 'O' Level Certified</span>
+                            <span>⏳ 5+ Years Teaching Experience</span>
+                            <span>👥 Mentored 5k+ students</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-content">
+                    <span class="section-tag">MEET THE TEACHER</span>
+                    <h2 class="section-title">Ankush Kumar</h2>
+                    <p class="about-intro">I believe that coding shouldn't be about memorizing syntax, but about <strong>building connections</strong>.</p>
+                    <p class="about-desc">
+                        As an experienced Computer Science educator holding **BCA**, **MCA**, and **M.Tech** degrees, alongside NIELIT/DOEACC **'O' Level** certification and other professional credentials, I have spent the last **5+ years** helping students simplify complex systems.
+                    </p>
+                    
+                    <div class="mentor-qualifications-grid">
+                        <div class="qual-item">🎓 M.Tech (Computer Science)</div>
+                        <div class="qual-item">🎓 MCA (Master of Computer Apps)</div>
+                        <div class="qual-item">🎓 BCA (Bachelor of Computer Apps)</div>
+                        <div class="qual-item">📜 NIELIT 'O' Level Certified</div>
+                        <div class="qual-item">💼 5+ Years Academic & Industry Exp</div>
+                        <div class="qual-item">✨ Specialized GATE & NET Mentor</div>
+                    </div>
+
+                    <p class="about-desc">
+                        I observed that many college students struggle with data structures and core concepts because they are taught abstractly. At CodeRishta, we strip away the intimidation. We teach DSA through real-life analogies, build web systems line-by-line, and simplify core concepts like Operating Systems and Databases so you can walk into any semester exam or placement interview with absolute confidence.
+                    </p>
+                    <div class="social-links">
+                        <a href="#" class="social-icon" aria-label="LinkedIn">💼 LinkedIn</a>
+                        <a href="#" class="social-icon" aria-label="YouTube">📺 YouTube</a>
+                        <a href="#" class="social-icon" aria-label="Discord">💬 Discord</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact-section">
+            <div class="grid-container contact-grid">
+                <div class="contact-info-panel">
+                    <span class="section-tag">GET IN TOUCH</span>
+                    <h2 class="section-title font-large">Let's Connect!</h2>
+                    <p class="contact-subtext">Have queries regarding batch schedule, discount structures, or syllabus roadmap? Write to me directly or join our community discord.</p>
+                    
+                    <div class="contact-details-list">
+                        <div class="contact-detail-item">
+                            <span class="contact-detail-icon">📧</span>
+                            <div>
+                                <h5>Email Mentor</h5>
+                                <p>support@coderishta.com</p>
+                            </div>
+                        </div>
+                        <div class="contact-detail-item">
+                            <span class="contact-detail-icon">💬</span>
+                            <div>
+                                <h5>Discord server</h5>
+                                <p>discord.gg/coderishta</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="contact-form-box">
+                    <form id="queryForm" class="contact-form">
+                        <h3 class="form-title">Send a Query</h3>
+                        <div class="form-group">
+                            <label for="form-name">Full Name</label>
+                            <input type="text" id="form-name" placeholder="John Doe" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="form-email">Email Address</label>
+                            <input type="email" id="form-email" placeholder="john@example.com" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="form-course">Interested Course</label>
+                            <select id="form-course">
+                                <option value="dsa">Mastering DSA</option>
+                                <option value="webdev">Full-Stack Web Dev</option>
+                                <option value="core">CS Core Fundamentals</option>
+                                <option value="languages">Coding Languages Foundation</option>
+                                <option value="other">General Query</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="form-message">Your Message</label>
+                            <textarea id="form-message" rows="4" placeholder="Tell us about your background or doubts..." required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-full btn-glow">Submit Inquiry</button>
+                    </form>
+                    
+                    <!-- Form Success Modal -->
+                    <div id="formSuccessModal" class="success-modal hidden">
+                        <div class="modal-content">
+                            <span class="modal-emoji">🎉</span>
+                            <h3>Inquiry Received!</h3>
+                            <p>Thank you for reaching out. Ankush Kumar or a student representative will reply on your registered email address within 24 hours.</p>
+                            <button id="btn-close-modal" class="btn btn-secondary">Close</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-about">
+                <a href="#" class="logo footer-logo">
+                    <!-- SVG logo copied -->
+                    <svg class="logo-svg" viewBox="0 0 100 40" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M22 10 L8 20 L22 30" fill="none" stroke="#FF6B4A" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+                        <path d="M42 10 L56 20 L42 30" fill="none" stroke="#E8B339" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+                        <path d="M22 23 C26 21, 28 21, 31 23 C33 24.5, 34 24.5, 36 23 C38 21.5, 40 21.5, 42 23" fill="none" stroke="#F5F0E8" stroke-width="2.5" stroke-linecap="round"/>
+                    </svg>
+                    <span class="logo-text">Code<span class="highlight-text">Rishta</span></span>
+                </a>
+                <p class="footer-desc">Building connections through high quality coding education, simplifying concepts, and empowering students to reach their dream placements.</p>
+            </div>
+            
+            <div class="footer-links">
+                <h4>Quick Links</h4>
+                <a href="#courses">Courses</a>
+                <a href="#roadmap">Roadmaps</a>
+                <a href="#visualizer">DSA Visualizer</a>
+                <a href="#resources">Free Resources</a>
+            </div>
+
+            <div class="footer-legal">
+                <h4>Contact Info</h4>
+                <p>📍 New Delhi, India</p>
+                <p>✉️ support@coderishta.com</p>
+                <p>💬 discord.gg/coderishta</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 CodeRishta. All Rights Reserved. Created with ❤️ for students.</p>
+        </div>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+</html>
